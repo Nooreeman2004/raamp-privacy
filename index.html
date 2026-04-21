@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAAMP – Terms & Conditions</title>
-  <meta name="description" content="Read the Terms and Conditions for RAAMP – Revolutionary AI-Powered Autonomous Marketing Platform. Effective 21 April 2026." />
+  <title>RAAMP – Privacy Policy</title>
+  <meta name="description" content="Read the Privacy Policy for RAAMP – Revolutionary AI-Powered Autonomous Marketing Platform. Effective 21 April 2026." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -23,6 +23,7 @@
       --text-body:    #c5cce0;
       --accent:       #a78bfa;
       --danger:       #ff6b6b;
+      --success:      #34d399;
     }
 
     /* ─── Reset & Base ──────────────────────────────────────────────────── */
@@ -275,12 +276,100 @@
       border-color: var(--primary);
       color: var(--text-body);
     }
+    .callout-success {
+      background: rgba(52,211,153,0.06);
+      border-color: var(--success);
+      color: #a7f3d0;
+    }
     .callout-title {
       font-weight: 700;
       margin-bottom: 0.35rem;
       display: flex;
       align-items: center;
       gap: 0.4rem;
+    }
+
+    /* ─── Retention Table ───────────────────────────────────────────────── */
+    .retention-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+    .retention-table th {
+      text-align: left;
+      padding: 0.65rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--border-glass);
+    }
+    .retention-table td {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+      vertical-align: top;
+    }
+    .retention-table tr:last-child td { border-bottom: none; }
+    .retention-table .data-type {
+      color: var(--foreground);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .retention-table .period {
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* ─── Third-Party Grid ──────────────────────────────────────────────── */
+    .provider-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0;
+    }
+    .provider-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid var(--border-glass);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .provider-card:hover {
+      border-color: rgba(109,90,255,0.35);
+      background: rgba(109,90,255,0.06);
+    }
+    .provider-name {
+      font-weight: 700;
+      color: var(--foreground);
+      font-size: 0.9rem;
+      margin-bottom: 0.25rem;
+    }
+    .provider-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin: 0;
+    }
+    .provider-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+      background: rgba(109,90,255,0.15);
+      color: var(--primary);
+      border: 1px solid rgba(109,90,255,0.25);
+    }
+    .provider-tag.dev {
+      background: rgba(255,107,107,0.1);
+      color: #ff9f9f;
+      border-color: rgba(255,107,107,0.25);
     }
 
     /* ─── Contact Box ───────────────────────────────────────────────────── */
@@ -305,33 +394,26 @@
     }
     .contact-box a:hover { color: var(--accent); text-decoration: underline; }
 
-    /* ─── Third-Party Links ─────────────────────────────────────────────── */
-    .link-row {
+    /* ─── Rights Row ─────────────────────────────────────────────────────── */
+    .rights-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.75rem;
+      gap: 0.6rem;
       margin: 1rem 0;
     }
-    .link-pill {
+    .right-badge {
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      background: var(--bg-glass);
-      border: 1px solid var(--border-glass);
+      background: rgba(52,211,153,0.07);
+      border: 1px solid rgba(52,211,153,0.2);
       border-radius: 50px;
-      padding: 0.4rem 1rem;
-      font-size: 0.85rem;
-      color: var(--primary);
-      text-decoration: none;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.82rem;
+      color: #6ee7b7;
       font-weight: 500;
-      transition: all 0.2s ease;
     }
-    .link-pill:hover {
-      background: rgba(109,90,255,0.15);
-      border-color: var(--primary);
-      color: var(--accent);
-      transform: translateY(-2px);
-    }
+    .right-badge svg { flex-shrink: 0; }
 
     /* ─── Footer Banner ─────────────────────────────────────────────────── */
     .terms-footer {
@@ -412,6 +494,10 @@
       .terms-card { padding: 1.5rem; }
       .toc { padding: 1.25rem; }
       .toc-list { grid-template-columns: 1fr 1fr; }
+      .provider-grid { grid-template-columns: 1fr; }
+      .retention-table { font-size: 0.82rem; }
+      .retention-table th,
+      .retention-table td { padding: 0.55rem 0.6rem; }
     }
   </style>
 </head>
@@ -437,7 +523,7 @@
 
     <!-- Page Header -->
     <header class="page-header">
-      <h1 class="page-title">Terms &amp; <span class="title-gradient">Conditions</span></h1>
+      <h1 class="page-title">Privacy <span class="title-gradient">Policy</span></h1>
       <p class="effective-date">Effective Date: 21 April 2026</p>
     </header>
 
@@ -445,299 +531,277 @@
     <nav class="toc" aria-label="Table of contents">
       <p class="toc-title">Contents</p>
       <ol class="toc-list">
-        <li><a href="#s1">1. Acceptance of Terms</a></li>
-        <li><a href="#s2">2. Service Scope</a></li>
-        <li><a href="#s3">3. User Responsibilities</a></li>
-        <li><a href="#s4">4. Intellectual Property</a></li>
-        <li><a href="#s5">5. Payments</a></li>
-        <li><a href="#s6">6. Limitation of Liability</a></li>
-        <li><a href="#s7">7. Termination</a></li>
-        <li><a href="#s8">8. Governing Law</a></li>
-        <li><a href="#s9">9. Mobile App Terms</a></li>
-        <li><a href="#s10">10. Contact Information</a></li>
+        <li><a href="#s1">1. Information We Collect</a></li>
+        <li><a href="#s2">2. How We Use Your Information</a></li>
+        <li><a href="#s3">3. Data Sharing &amp; Disclosure</a></li>
+        <li><a href="#s4">4. Data Storage &amp; Security</a></li>
+        <li><a href="#s5">5. Data Retention</a></li>
+        <li><a href="#s6">6. Third-Party Services</a></li>
+        <li><a href="#s7">7. Your Rights</a></li>
+        <li><a href="#s8">8. Children's Privacy</a></li>
+        <li><a href="#s9">9. Changes to This Policy</a></li>
+        <li><a href="#s10">10. Contact</a></li>
       </ol>
     </nav>
 
-    <!-- Terms Card -->
+    <!-- Policy Card -->
     <article class="terms-card">
+
+      <!-- Intro -->
+      <div class="terms-section" id="s-intro" style="padding-bottom:1.75rem; margin-bottom:1.75rem;">
+        <p>
+          <strong style="color:var(--foreground)">RAAMP</strong> ("we", "our", or "us") respects your privacy and is committed to protecting
+          your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our
+          application and related services (the "Service").
+        </p>
+      </div>
 
       <!-- Section 1 -->
       <section class="terms-section" id="s1">
         <span class="section-number">Section 01</span>
-        <h2 class="section-h2">1. Acceptance of Terms</h2>
+        <h2 class="section-h2">1. Information We Collect</h2>
+        <p>We may collect the following types of information:</p>
+
+        <h3 class="section-h3">a) Account Information</h3>
+        <ul class="terms-list">
+          <li>Name and email address you provide during signup</li>
+          <li>Password (stored as a secure hash — never in plain text)</li>
+        </ul>
+
+        <h3 class="section-h3">b) Connected Platform Data — Meta / Instagram / Facebook (optional)</h3>
         <p>
-          By creating an account, accessing, or using <strong>RAAMP</strong> (Revolutionary AI-Powered Autonomous Marketing Platform),
-          you agree to be bound by these Terms &amp; Conditions and our Privacy Policy. If you are using RAAMP on behalf
-          of a business or other legal entity, you represent and warrant that you have the authority to bind that
-          entity to these terms. In such cases, "you" and "your" refer to that entity.
+          If you connect your Instagram Business account or Facebook Page to RAAMP, we may store:
         </p>
-        <p>
-          If you do not agree to these terms, you must not access or use RAAMP. We reserve the right to update these
-          terms at any time, and your continued use of the platform constitutes acceptance of any modifications.
-        </p>
+        <ul class="terms-list">
+          <li>Account/Page identifiers (e.g., Page ID, IG Business ID)</li>
+          <li>Access tokens (stored securely and never exposed publicly)</li>
+          <li>Comment/post identifiers and webhook event metadata needed to deliver enabled features (e.g., auto-replies) and maintain auditability</li>
+        </ul>
+        <div class="callout callout-info">
+          <p class="callout-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Optional Integration
+          </p>
+          Connecting your Meta / Instagram / Facebook account is entirely optional. You can disconnect at any time from within your account settings, and associated tokens will be deleted immediately.
+        </div>
+
+        <h3 class="section-h3">c) Usage and Technical Data</h3>
+        <ul class="terms-list">
+          <li>Basic activity logs (feature usage, timestamps) and error diagnostics</li>
+          <li>Device/browser information and IP address (for security and troubleshooting)</li>
+        </ul>
       </section>
 
       <!-- Section 2 -->
       <section class="terms-section" id="s2">
         <span class="section-number">Section 02</span>
-        <h2 class="section-h2">2. Service Scope &amp; Limitations</h2>
-
-        <h3 class="section-h3">2.1 AI-Driven Automation</h3>
-        <p>
-          RAAMP includes AI-assisted features intended to help with marketing tasks and automation. Outputs may be
-          inaccurate or incomplete and should be reviewed by you.
-        </p>
+        <h2 class="section-h2">2. How We Use Your Information</h2>
+        <p>We use your information to:</p>
         <ul class="terms-list">
-          <li>You are responsible for decisions you make using the Service.</li>
-          <li>RAAMP does not guarantee results or outcomes.</li>
+          <li>Provide and operate RAAMP's services</li>
+          <li>Enable integrations you choose to connect — for example, to receive comment events via webhooks and post auto-replies when that feature is enabled</li>
+          <li>Monitor performance, troubleshoot issues, and prevent misuse</li>
+          <li>Maintain security and integrity of the Service</li>
         </ul>
-        <div class="callout callout-warning">
-          <p class="callout-title">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-            Important Disclaimer
-          </p>
-          All AI-generated outputs, predictions, and recommendations are automated and data-driven. RAAMP does not guarantee
-          specific financial outcomes, performance metrics, or results including but not limited to: Return on Ad Spend (ROAS),
-          lead volume, conversion rates, revenue growth, or campaign success. Marketing outcomes depend on multiple factors
-          beyond RAAMP's control.
-        </div>
-
-        <h3 class="section-h3">2.2 Third-Party API Dependencies</h3>
-        <p>Core RAAMP features rely on external APIs and third-party services, including but not limited to:</p>
-        <ul class="terms-list">
-          <li>Google Maps API for location-based services and geolocation targeting</li>
-          <li>Instagram API for social media integration and trend analysis</li>
-          <li>Firebase Crashlytics for application stability monitoring</li>
-          <li>Facebook services for advertising integration</li>
-          <li>Other marketing platform APIs and data sources</li>
-        </ul>
-        <p>RAAMP is not responsible for:</p>
-        <ul class="terms-list">
-          <li>Rate limits, usage restrictions, or policy changes imposed by external APIs</li>
-          <li>Service outages, downtime, or performance issues of third-party providers</li>
-          <li>Accuracy, completeness, or freshness of data provided by external APIs</li>
-          <li>Changes to API availability, pricing, or functionality</li>
-          <li>Compliance violations resulting from your use of third-party platforms</li>
-        </ul>
-        <p>Third-party Terms &amp; Conditions:</p>
-        <div class="link-row">
-          <a href="https://firebase.google.com/terms/crashlytics" target="_blank" rel="noopener noreferrer" class="link-pill">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Firebase Crashlytics
-          </a>
-          <a href="https://www.facebook.com/legal/terms" target="_blank" rel="noopener noreferrer" class="link-pill">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Facebook
-          </a>
+        <div class="callout callout-info">
+          We do <strong>not</strong> use your data for advertising, profiling for third-party purposes, or sale to data brokers.
         </div>
       </section>
 
       <!-- Section 3 -->
       <section class="terms-section" id="s3">
         <span class="section-number">Section 03</span>
-        <h2 class="section-h2">3. User Responsibilities</h2>
-
-        <h3 class="section-h3">3.1 Content Ownership &amp; Compliance</h3>
-        <p>Users are solely responsible for all content created, uploaded, or generated through RAAMP, including:</p>
+        <h2 class="section-h2">3. Data Sharing and Disclosure</h2>
+        <div class="callout callout-success">
+          <p class="callout-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Our Commitment
+          </p>
+          We do <strong>not</strong> sell your personal data. Period.
+        </div>
+        <p>We may share information only in the following circumstances:</p>
         <ul class="terms-list">
-          <li>Marketing creatives (images, videos, graphics)</li>
-          <li>Campaign copy, captions, and messaging</li>
-          <li>Offers, promotions, and pricing information</li>
-          <li>AI-generated content based on user inputs and preferences</li>
-          <li>Brand assets (logos, colors, tone guidelines)</li>
+          <li>With service providers that help us operate the Service (see Section 6 for specific providers)</li>
+          <li>If required by law, court order, or binding legal process</li>
+          <li>To protect the rights, safety, and integrity of the Service and its users</li>
         </ul>
-        <p>You are responsible for ensuring your content and campaigns comply with:</p>
-        <ul class="terms-list">
-          <li>All applicable laws and regulations (including GDPR, CCPA, and other data protection laws)</li>
-          <li>Advertising platform policies (Facebook, Instagram, Google Ads, etc.)</li>
-          <li>Intellectual property rights and trademark laws</li>
-          <li>Industry-specific regulations (health, finance, legal, etc.)</li>
-          <li>Truth in advertising and consumer protection standards</li>
-        </ul>
-
-        <h3 class="section-h3">3.2 Ethical Data Use &amp; Prohibited Activities</h3>
-        <p>The following activities are strictly prohibited:</p>
-        <ul class="terms-list">
-          <li>Unauthorized scraping, data extraction, or reverse engineering of RAAMP</li>
-          <li>Attempting to access, modify, or interfere with RAAMP's systems or infrastructure</li>
-          <li>Using RAAMP to transmit spam, malware, or malicious content</li>
-          <li>Violating third-party rights or terms of service</li>
-          <li>Creating false or misleading campaigns</li>
-          <li>Sharing account credentials with unauthorized parties</li>
-          <li>Using RAAMP for illegal, fraudulent, or deceptive purposes</li>
-        </ul>
-        <p>RAAMP reserves the right to suspend or terminate accounts that violate these terms.</p>
       </section>
 
       <!-- Section 4 -->
       <section class="terms-section" id="s4">
         <span class="section-number">Section 04</span>
-        <h2 class="section-h2">4. Intellectual Property Rights</h2>
-
-        <h3 class="section-h3">4.1 RAAMP Intellectual Property</h3>
-        <p>All aspects of the RAAMP platform are proprietary and protected by intellectual property laws. This includes:</p>
-        <ul class="terms-list">
-          <li>AI algorithms, machine learning models, and neural network architectures</li>
-          <li>TensorFlow models and Bayesian analytical methods</li>
-          <li>Generative Creative Studio technology and AI image generation systems</li>
-          <li>RAAMP Assistant conversational AI and natural language processing</li>
-          <li>Hyperlocal targeting algorithms and geolocation scoring systems</li>
-          <li>A/B Auto-Optimization Layer and budget allocation logic</li>
-          <li>Attribution analytics and performance prediction models</li>
-          <li>Platform design, user interface, and user experience elements</li>
-          <li>Source code, databases, APIs, and technical infrastructure</li>
-          <li>RAAMP brand, logos, trademarks, and trade names</li>
-        </ul>
+        <h2 class="section-h2">4. Data Storage and Security</h2>
         <p>
-          Users are granted a limited, non-exclusive, non-transferable license to access and use RAAMP solely for
-          their marketing purposes. This license does not grant any ownership rights to RAAMP's technology or intellectual property.
+          We implement reasonable technical and organizational measures to protect your data from unauthorized access, loss,
+          or misuse. These measures include, but are not limited to: encrypted storage of sensitive tokens, hashed passwords,
+          and access-controlled infrastructure.
         </p>
-
-        <h3 class="section-h3">4.2 User Data License</h3>
-        <p>By using RAAMP, you grant RAAMP a non-exclusive, worldwide, royalty-free license to use, process, analyze,
-          and store your data for the following purposes:</p>
-        <ul class="terms-list">
-          <li>Operating and providing RAAMP services to you</li>
-          <li>Training, improving, and optimizing AI models and algorithms</li>
-          <li>Enhancing platform features, predictions, and recommendations</li>
-          <li>Conducting aggregate analytics and performance benchmarking</li>
-          <li>Developing new features and capabilities</li>
-        </ul>
-        <div class="callout callout-info">
-          All data used for AI training is anonymized and aggregated to protect user privacy. RAAMP will not share your
-          identifiable business data with third parties without your consent, except as required by law or specified in our Privacy Policy.
+        <div class="callout callout-warning">
+          <p class="callout-title">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            Security Limitation
+          </p>
+          No system is completely secure. While we take every reasonable precaution, we cannot guarantee absolute security against all possible threats.
         </div>
       </section>
 
       <!-- Section 5 -->
       <section class="terms-section" id="s5">
         <span class="section-number">Section 05</span>
-        <h2 class="section-h2">5. Payments</h2>
-        <p>
-          RAAMP is provided as a final year project demonstration and does not include paid subscriptions or payment
-          processing unless explicitly stated in the Service.
-        </p>
+        <h2 class="section-h2">5. Data Retention (Specific Periods)</h2>
+        <p>Where possible, RAAMP uses specific, defined retention periods:</p>
+
+        <table class="retention-table" aria-label="Data retention periods">
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Retention Period</th>
+              <th>Trigger for Deletion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="data-type">Account data</td>
+              <td class="period">Active account lifetime + 30 days</td>
+              <td>Verified deletion request</td>
+            </tr>
+            <tr>
+              <td class="data-type">Integration tokens</td>
+              <td class="period">While integration is connected</td>
+              <td>Disconnect or deletion request</td>
+            </tr>
+            <tr>
+              <td class="data-type">Webhook / audit records (e.g., auto-reply logs)</td>
+              <td class="period">Up to 90 days</td>
+              <td>Automatic expiry</td>
+            </tr>
+            <tr>
+              <td class="data-type">Operational logs</td>
+              <td class="period">Up to 30 days</td>
+              <td>Automatic expiry</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout callout-info">
+          Some limited information may be retained beyond these periods where required for security, fraud prevention, or legal compliance.
+        </div>
       </section>
 
       <!-- Section 6 -->
       <section class="terms-section" id="s6">
         <span class="section-number">Section 06</span>
-        <h2 class="section-h2">6. Limitation of Liability</h2>
-        <div class="callout callout-warning">
-          <p class="callout-title">Legal Notice</p>
-          TO THE MAXIMUM EXTENT PERMITTED BY LAW, RAAMP SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
-          CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOST PROFITS, LOST REVENUE, LOST DATA,
-          OR BUSINESS INTERRUPTION, ARISING FROM YOUR USE OF OR INABILITY TO USE THE PLATFORM.
-        </div>
+        <h2 class="section-h2">6. Third-Party Services (Actual Providers)</h2>
         <p>
-          RAAMP's total liability for any claims arising from these terms or your use of the platform shall not exceed
-          the amount you paid to RAAMP in the three (3) months preceding the claim.
+          RAAMP integrates with third-party services to operate the platform. Depending on the features you have enabled,
+          this may include the following providers. Each has its own independent privacy policy.
+        </p>
+
+        <div class="provider-grid">
+          <div class="provider-card">
+            <div class="provider-tag">Social / Webhooks</div>
+            <p class="provider-name">Meta Platforms, Inc.</p>
+            <p class="provider-desc">Facebook/Instagram Graph API &amp; Webhooks — receives comment events and posts replies when enabled.</p>
+          </div>
+          <div class="provider-card">
+            <div class="provider-tag">AI</div>
+            <p class="provider-name">OpenAI</p>
+            <p class="provider-desc">AI text generation and analysis, used when AI-powered response features are enabled.</p>
+          </div>
+          <div class="provider-card">
+            <div class="provider-tag">AI / Vector DB</div>
+            <p class="provider-name">Pinecone</p>
+            <p class="provider-desc">Vector database used for retrieval-augmented features when enabled.</p>
+          </div>
+          <div class="provider-card">
+            <div class="provider-tag">Media</div>
+            <p class="provider-name">Cloudinary</p>
+            <p class="provider-desc">Media storage and processing used when media-related features are enabled.</p>
+          </div>
+          <div class="provider-card">
+            <div class="provider-tag">Database</div>
+            <p class="provider-name">MongoDB</p>
+            <p class="provider-desc">Primary database storage for user accounts, integrations, and application data.</p>
+          </div>
+          <div class="provider-card">
+            <div class="provider-tag dev">Dev / Testing Only</div>
+            <p class="provider-name">ngrok</p>
+            <p class="provider-desc">Webhook tunnel used exclusively for local development and testing. Not used in production.</p>
+          </div>
+        </div>
+
+        <p style="margin-top:1rem;">
+          We are not responsible for the data practices of these third-party providers. We encourage you to review their
+          respective privacy policies.
         </p>
       </section>
 
       <!-- Section 7 -->
       <section class="terms-section" id="s7">
         <span class="section-number">Section 07</span>
-        <h2 class="section-h2">7. Termination</h2>
+        <h2 class="section-h2">7. Your Rights (Access / Deletion)</h2>
+        <p>You have the following rights with respect to your personal data:</p>
+
+        <div class="rights-row">
+          <span class="right-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            Access your data
+          </span>
+          <span class="right-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+            Request deletion
+          </span>
+          <span class="right-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+            Correct inaccuracies
+          </span>
+          <span class="right-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Disconnect integrations
+          </span>
+        </div>
+
         <p>
-          RAAMP reserves the right to suspend or terminate your account at any time for violations of these Terms,
-          fraudulent activity, or any other reason at our sole discretion. Upon termination:
+          To request access to your data or to delete your RAAMP account and associated data, please contact us at
+          <a href="mailto:malik.noor.eman@gmail.com" style="color:var(--primary);text-decoration:none;font-weight:500;">malik.noor.eman@gmail.com</a>
+          or follow the data deletion instructions linked from your account settings.
         </p>
-        <ul class="terms-list">
-          <li>Your access to RAAMP will be immediately revoked</li>
-          <li>Active campaigns will be paused or terminated</li>
-          <li>You remain responsible for any outstanding fees or charges</li>
-          <li>RAAMP may retain your data as required by law or our data retention policies</li>
-        </ul>
-        <p>
-          You may terminate your account at any time through your account settings or by contacting support.
-          Termination does not relieve you of obligations incurred prior to termination.
-        </p>
+        <div class="callout callout-info">
+          Account deletion requests are processed within <strong>30 days</strong> of verified receipt.
+        </div>
       </section>
 
       <!-- Section 8 -->
       <section class="terms-section" id="s8">
         <span class="section-number">Section 08</span>
-        <h2 class="section-h2">8. Governing Law &amp; Dispute Resolution</h2>
+        <h2 class="section-h2">8. Children's Privacy</h2>
         <p>
-          These Terms shall be governed by and construed in accordance with applicable laws, without regard to conflict
-          of law principles. Any disputes arising from these Terms or your use of RAAMP shall be resolved through binding
-          arbitration, except where prohibited by law.
+          RAAMP is not intended for individuals under the age of <strong style="color:var(--foreground)">13</strong>.
+          We do not knowingly collect personal data from children. If you believe a child has provided us with personal
+          data, please contact us immediately and we will take steps to delete such information.
         </p>
       </section>
 
-      <!-- Section 9 — Mobile App Terms -->
+      <!-- Section 9 -->
       <section class="terms-section" id="s9">
         <span class="section-number">Section 09</span>
-        <h2 class="section-h2">9. Mobile Application Terms</h2>
+        <h2 class="section-h2">9. Changes to This Policy</h2>
         <p>
-          These terms and conditions apply to the RAAMP mobile application (hereby referred to as "Application") created
-          by the Service Provider as a Free service.
+          We may update this Privacy Policy from time to time. When we do, we will revise the <strong style="color:var(--foreground)">Effective Date</strong>
+          at the top of this page. We encourage you to review this page periodically to stay informed about how we protect your data.
         </p>
         <p>
-          Unauthorized copying, modification of the Application, any part of the Application, or our trademarks is
-          strictly prohibited. Any attempts to extract the source code of the Application, translate the Application into
-          other languages, or create derivative versions are not permitted. All trademarks, copyrights, database rights,
-          and other intellectual property rights related to the Application remain the property of the Service Provider.
-        </p>
-
-        <h3 class="section-h3">9.1 Device Security</h3>
-        <p>
-          The Application stores and processes personal data that you have provided in order to provide the Service. It is
-          your responsibility to maintain the security of your phone and access to the Application. The Service Provider
-          strongly advises against jailbreaking or rooting your phone. Such actions could:
-        </p>
-        <ul class="terms-list">
-          <li>Expose your phone to malware, viruses, and malicious programs</li>
-          <li>Compromise your phone's security features</li>
-          <li>Result in the Application not functioning correctly or at all</li>
-        </ul>
-
-        <h3 class="section-h3">9.2 Connectivity &amp; Data Charges</h3>
-        <p>
-          Some functions of the Application require an active internet connection. The Service Provider cannot be held
-          responsible if the Application does not function at full capacity due to lack of Wi-Fi access or exhausted data allowance.
-        </p>
-        <p>
-          If you are using the application outside of a Wi-Fi area, your mobile network provider's agreement terms still apply.
-          You may incur charges from your mobile provider for data usage, including roaming data charges if you use the
-          application outside of your home territory without disabling data roaming.
-        </p>
-
-        <h3 class="section-h3">9.3 AI Technologies</h3>
-        <p>
-          The Application incorporates Artificial Intelligence (AI) technologies to provide certain features or services.
-          By using the Application, you acknowledge and agree that AI may be used to process data and deliver functionalities.
-          The Service Provider ensures that all AI usage complies with applicable laws and is designed to benefit the user experience.
-        </p>
-
-        <h3 class="section-h3">9.4 Updates &amp; Availability</h3>
-        <p>
-          The Service Provider may wish to update the application at some point. The application is currently available as
-          per the requirements for the operating system. You agree to always accept updates to the application when offered
-          to you. The Service Provider may also cease providing the application and may terminate its use at any time without
-          prior notice. Upon any termination:
-        </p>
-        <ul class="terms-list">
-          <li>The rights and licenses granted to you in these terms will end</li>
-          <li>You must cease using the application and delete it from your device if necessary</li>
-        </ul>
-
-        <h3 class="section-h3">9.5 Changes to Terms</h3>
-        <p>
-          The Service Provider may periodically update their Terms and Conditions. Therefore, you are advised to review this
-          page regularly for any changes. The Service Provider will notify you of any changes by posting the new Terms and
-          Conditions on this page.
+          Continued use of the Service following the posting of changes constitutes your acceptance of the updated policy.
         </p>
       </section>
 
       <!-- Section 10 -->
       <section class="terms-section" id="s10">
         <span class="section-number">Section 10</span>
-        <h2 class="section-h2">10. Contact Information</h2>
-        <p>If you have questions about these Terms &amp; Conditions, please contact us at:</p>
+        <h2 class="section-h2">10. Contact</h2>
+        <p>For privacy questions, data access requests, or deletion requests, please contact us:</p>
         <div class="contact-box">
-          <p class="label">RAAMP Support</p>
+          <p class="label">RAAMP Privacy Contact</p>
           <p>Email: <a href="mailto:malik.noor.eman@gmail.com">malik.noor.eman@gmail.com</a></p>
         </div>
       </section>
@@ -745,8 +809,8 @@
       <!-- Footer -->
       <div class="terms-footer">
         <p>
-          By using RAAMP, you acknowledge that you have read, understood, and agree to be bound by these
-          Terms &amp; Conditions. These terms are effective as of <strong>21 April 2026</strong>.
+          This Privacy Policy is effective as of <strong>21 April 2026</strong>. By using RAAMP,
+          you acknowledge that you have read and understood this policy.
         </p>
       </div>
 
@@ -797,11 +861,14 @@
     /* ── Smooth scroll for ToC links ───────────────────────────────────── */
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener('click', e => {
-        e.preventDefault();
         const target = document.querySelector(a.getAttribute('href'));
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
       });
     });
   </script>
+
 </body>
 </html>
